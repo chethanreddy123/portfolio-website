@@ -83,7 +83,7 @@ The site needs no API keys or application backend. Navigation, deep-linked case 
 
 ## Content edition — 21 October 2026
 
-FDE-2 progression begins in May 2026, as confirmed by Chethan on 21 October.
+FDE-2 progression begins in May 2025, as corrected by Chethan on 1 December 2026.
 
 The edition leads with forward deployed engineering, agentic AI, multimodal applications, evaluation and enterprise AI systems. Four capability cards connect this positioning to named projects and engineering cases; implementation tools remain in supporting details. Hermes Agent and OpenClaw are described as hands-on setup and configuration.
 

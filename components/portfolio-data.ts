@@ -101,7 +101,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.staple.ai/",
     logo: "/company-logos/staple-ai.png",
     "role": "Forward Deployed Engineer (FDE-2)",
-    "period": "At Staple · May 2024 — Present",
+    "period": "At Staple · May 2023 — Present",
     "location": "Singapore · Hybrid",
     "group": "Engineering",
     "current": true,
@@ -110,15 +110,15 @@ export const career: CareerEntry[] = [
     "progression": [
       {
         "title": "Forward Deployed Engineer · FDE-2",
-        "period": "May 2026 — Present"
+        "period": "May 2025 — Present"
       },
       {
         "title": "AI Software Engineer · SDE-2",
-        "period": "From May 2025 · Earlier role"
+        "period": "From May 2024 · Earlier role"
       },
       {
         "title": "AI Software Engineer · SDE-1",
-        "period": "From May 2024 · Earlier role"
+        "period": "From May 2023 · Earlier role"
       }
     ],
     "details": [
@@ -149,7 +149,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/96054350/",
     logo: "/company-logos/dotnitron.png",
     "role": "AI Software Engineer",
-    "period": "Dec 2023 — May 2024",
+    "period": "Dec 2022 — May 2023",
     "location": "USA · Remote",
     "group": "Engineering",
     "context": "Alvarez & Marsal engagement · Diligence GPT",
@@ -158,7 +158,7 @@ export const career: CareerEntry[] = [
     "details": [
       "Built with Django, FastAPI and ArangoDB; integrated LangChain and OpenAI into retrieval and application workflows.",
       "Designed AI-backed services, reviewed code, debugged integrations and tested model/backend behavior.",
-      "The Alvarez & Marsal engagement continued through June 2024 as part of this client assignment."
+      "The Alvarez & Marsal engagement continued through June 2023 as part of this client assignment."
     ],
     "stack": [
       "Python",
@@ -174,7 +174,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/31207209/",
     logo: "/company-logos/bajaj-finserv-health.png",
     role: "Data Science Engineer Intern",
-    period: "May — Aug 2023",
+    period: "May — Aug 2022",
     location: "Pune, India · On-site",
     group: "Engineering",
     summary:
@@ -192,7 +192,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://vit.ac.in/",
     logo: "/company-logos/vit.webp",
     role: "Project Intern · Backend Development & Data",
-    period: "Dec 2022 — Jun 2023",
+    period: "Dec 2021 — Jun 2022",
     location: "Vellore, India · On-site",
     group: "Engineering",
     summary:
@@ -215,7 +215,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://app.smartdietplanner.com/",
     logo: "/company-logos/smart-diet-planner.png",
     role: "Machine Learning Researcher · Intern",
-    period: "Aug 2022 — Apr 2023",
+    period: "Aug 2021 — Apr 2022",
     location: "India · Research & development",
     group: "Engineering",
     summary:
@@ -241,7 +241,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/68142405/",
     logo: "/company-logos/grroom.png",
     role: "Machine Learning Intern → Team Lead",
-    period: "Nov 2021 — Feb 2022",
+    period: "Nov 2020 — Feb 2021",
     location: "India",
     group: "Engineering",
     summary:
@@ -261,11 +261,11 @@ export const career: CareerEntry[] = [
     progression: [
       {
         title: "Team Lead",
-        period: "Jan — Feb 2022",
+        period: "Jan — Feb 2021",
       },
       {
         title: "Machine Learning Intern",
-        period: "Nov 2021 — Jan 2022",
+        period: "Nov 2020 — Jan 2021",
       },
     ],
   },
@@ -274,7 +274,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/78004643/",
     logo: "/company-logos/edvi.png",
     role: "Software Engineer Mentor",
-    period: "Oct 2022 — Mar 2023",
+    period: "Oct 2021 — Mar 2022",
     location: "Delhi, India · Remote · Freelance",
     group: "Teaching",
     summary:
@@ -291,7 +291,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/13338649/",
     logo: "/company-logos/modo-edulabs.png",
     role: "Machine Learning Content Associate",
-    period: "Aug 2022 — Mar 2023",
+    period: "Aug 2021 — Mar 2022",
     location: "India · Part-time",
     group: "Teaching",
     summary:
@@ -311,7 +311,7 @@ export const career: CareerEntry[] = [
   {
     company: "RoboGems",
     role: "Machine Learning Instructor",
-    period: "Aug 2022 — Jun 2023",
+    period: "Aug 2021 — Jun 2022",
     location: "India · Remote · Part-time",
     group: "Teaching",
     summary:
@@ -333,7 +333,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/13743165/",
     logo: "/company-logos/tekie.png",
     role: "Python Programming Mentor",
-    period: "Jun 2021 — Oct 2022",
+    period: "Jun 2020 — Oct 2021",
     location: "Bengaluru, India · Part-time",
     group: "Teaching",
     summary:
@@ -356,7 +356,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/5239646/",
     logo: "/company-logos/camp-k12.png",
     role: "Coding Instructor · Python & AI",
-    period: "Jun — Aug 2022",
+    period: "Jun — Aug 2021",
     location: "India · Part-time",
     group: "Teaching",
     summary:
@@ -372,7 +372,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://cybeorg.com/",
     logo: "/company-logos/cybeorg.png",
     role: "Coding Tutor → Coding Consultant",
-    period: "Mar — Dec 2021",
+    period: "Mar — Dec 2020",
     location: "India / Dubai, UAE",
     group: "Teaching",
     summary:
@@ -386,11 +386,11 @@ export const career: CareerEntry[] = [
     progression: [
       {
         title: "Coding Consultant",
-        period: "Jun — Dec 2021",
+        period: "Jun — Dec 2020",
       },
       {
         title: "Coding Tutor · Intern",
-        period: "Mar — Jun 2021",
+        period: "Mar — Jun 2020",
       },
     ],
   },
@@ -399,7 +399,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.cipherschools.com/",
     logo: "/company-logos/cipherschools.png",
     role: "Teaching Assistant",
-    period: "May — Jun 2021",
+    period: "May — Jun 2020",
     location: "India · Internship",
     group: "Teaching",
     summary:
@@ -415,7 +415,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.vitrendz.in/",
     logo: "/company-logos/vitrendz.jpg",
     role: "Technical Team · Machine Learning",
-    period: "Aug 2021 — Jan 2023",
+    period: "Aug 2020 — Jan 2022",
     location: "Vellore, India · Part-time",
     group: "Community",
     summary:
@@ -429,11 +429,11 @@ export const career: CareerEntry[] = [
     progression: [
       {
         title: "Machine Learning · Tech Team",
-        period: "Apr 2022 — Jan 2023",
+        period: "Apr 2021 — Jan 2022",
       },
       {
         title: "Technical Team Member",
-        period: "Aug 2021 — Apr 2022",
+        period: "Aug 2020 — Apr 2021",
       },
     ],
   },
@@ -442,7 +442,7 @@ export const career: CareerEntry[] = [
     companyUrl: "https://www.linkedin.com/company/66354865/",
     logo: "/company-logos/team-autoz.png",
     role: "Technical Team Member · Machine Learning",
-    period: "Oct — Dec 2021",
+    period: "Oct — Dec 2020",
     location: "India · Part-time",
     group: "Community",
     summary:
