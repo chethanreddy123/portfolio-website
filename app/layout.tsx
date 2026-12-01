@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Chethan Reddy — FDE, Agentic AI & Enterprise AI Systems",
   description:
-    "Chethan Reddy, FDE-2 at Staple AI. Agentic workflows, multimodal AI, RAG and LLM evaluation, with engineering delivery for 20+ enterprise customers. Remote from India.",
+    "Chethan Reddy, FDE-2 at Staple AI. Agentic workflows, multimodal AI, RAG and LLM evaluation, with engineering delivery for 35+ enterprise customers. Remote from India.",
   alternates: { canonical: siteUrl },
   openGraph: {
     type: "website",

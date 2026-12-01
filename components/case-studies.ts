@@ -257,7 +257,7 @@ export const caseStudies: CaseStudy[] = [
     "question": "Customer requests, production failures and usage patterns need to become clear engineering work, with a way to verify the result and support adoption.",
     "decision": "Use reproducible cases, baseline snapshots and dry-run checks to scope production changes and verify recovery against the customer workflow.",
     "approach": [
-      "Own technical discovery and engineering delivery for 20+ enterprise customers. Personally design, code, test and roll out customer features and integrations, collaborating with product, engineering and customer success on shared dependencies.",
+      "Own technical discovery and engineering delivery for 35+ enterprise customers. Personally design, code, test and roll out customer features and integrations, collaborating with product, engineering and customer success on shared dependencies.",
       "Use document comparisons, replay tools and logs to separate model, data and code defects; build reproducible cases before choosing the fix.",
       "Build migration baselines, staged rollout plans, export-parity checks and rollback procedures. Lead incident recovery with transactional repairs, dry-run tools and post-recovery verification.",
       "Build AI dashboards and agents around customer telemetry to surface usage patterns, support adoption discussions and identify usage-growth and upsell opportunities."

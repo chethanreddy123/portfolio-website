@@ -383,7 +383,7 @@ export default function Portfolio() {
             </p>
             <p className="intro-description">
               I build agentic workflows, retrieval systems and multimodal AI applications.
-              At Staple AI, I own engineering delivery for 20+ enterprise customers.
+              At Staple AI, I own engineering delivery for 35+ enterprise customers.
               I personally implement approximately 80% of the requirements for my customer portfolio,
               from architecture and code to testing, rollout and production support.
             </p>
@@ -422,7 +422,7 @@ export default function Portfolio() {
           <dl className="intro-facts">
             <div>
               <dt>CURRENT SCOPE</dt>
-              <dd>20+ enterprise customers</dd>
+              <dd>35+ enterprise customers</dd>
             </div>
             <div>
               <dt>ENGINEERING FOCUS</dt>

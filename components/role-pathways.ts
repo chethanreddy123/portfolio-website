@@ -18,7 +18,7 @@ export const rolePathways: RolePathway[] = [
     roles: "Forward deployed engineering · Solutions engineering · Customer engineering",
     firstCase: "enterprise",
     evidence: [
-      { title: "Enterprise delivery", measure: "20+ customers", detail: "Personally design, implement, test and roll out customer requirements, with ongoing production ownership.", href: "#case-enterprise" },
+      { title: "Enterprise delivery", measure: "35+ customers", detail: "Personally design, implement, test and roll out customer requirements, with ongoing production ownership.", href: "#case-enterprise" },
       { title: "Production AI integration", measure: "3 regions", detail: "Model-service APIs and cross-service delivery for complex-table extraction.", href: "#case-production-ai" },
       { title: "Release verification", measure: "70 endpoints", detail: "API contracts, negative cases and complete workflow checks.", href: "#case-regression" },
     ],

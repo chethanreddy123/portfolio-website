@@ -86,7 +86,7 @@ export const currentWork = [
   },
   {
     "title": "Customer telemetry and adoption agents",
-    "text": "Personally design, code, test and deliver solutions for 20+ enterprise customers, from discovery and migrations to verified recovery. Build dashboards and AI agents around customer telemetry to support adoption and identify usage-growth and upsell opportunities.",
+    "text": "Personally design, code, test and deliver solutions for 35+ enterprise customers, from discovery and migrations to verified recovery. Build dashboards and AI agents around customer telemetry to support adoption and identify usage-growth and upsell opportunities.",
     "tags": [
       "Enterprise delivery",
       "Customer telemetry",
@@ -106,7 +106,7 @@ export const career: CareerEntry[] = [
     "group": "Engineering",
     "current": true,
     "context": "Enterprise AI · Product engineering · Customer delivery",
-    "summary": "Own customer requirements end to end for 20+ enterprise customers: personally design, implement, test and roll out AI features, integrations and production fixes, with ongoing adoption support.",
+    "summary": "Own customer requirements end to end for 35+ enterprise customers: personally design, implement, test and roll out AI features, integrations and production fixes, with ongoing adoption support.",
     "progression": [
       {
         "title": "Forward Deployed Engineer · FDE-2",
@@ -545,7 +545,7 @@ export const projects: Project[] = [
     "name": "Enterprise migrations & recovery",
     "category": "Backend & platforms",
     "type": "Staple AI · Forward deployed engineering",
-    "summary": "Hands-on implementation of customer requirements, model migrations and production fixes across a portfolio of 20+ enterprise customers.",
+    "summary": "Hands-on implementation of customer requirements, model migrations and production fixes across a portfolio of 35+ enterprise customers.",
     "details": [
       "Build baseline snapshots, dry-run migration tools, bounded writes, rollback procedures and export-parity checks.",
       "Use source documents, replay tools, logs and data reconciliation to distinguish model behavior, configuration and code defects.",
