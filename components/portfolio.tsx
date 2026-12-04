@@ -387,7 +387,7 @@ export default function Portfolio() {
               I personally implement approximately 80% of the requirements for my customer portfolio,
               from architecture and code to testing, rollout and production support.
             </p>
-            <p className="intro-availability">Based in India · Remote opportunities with global teams</p>
+            <p className="intro-availability">Based in Bengaluru, India · Remote opportunities with global teams</p>
             <div className="intro-links">
               <a className="solid-button" href="#work">
                 See the engineering <Arrow />
@@ -1056,7 +1056,7 @@ export default function Portfolio() {
                 <ExternalLink href={`${basePath}/CV.pdf`}>Résumé</ExternalLink>
               </div>
               <p className="contact-location">
-                Based in India · IST (UTC+5:30) · Seeking roles that support working remotely from India.
+                Bengaluru, India · IST (UTC+5:30) · Seeking roles that support working remotely from India.
               </p>
             </section>
           </div>
